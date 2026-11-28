@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Atributos para PatternView -->
+    <declare-styleable name="PatternView">
+        <attr name="dotColor" format="color"/>
+        <attr name="lineColor" format="color"/>
+        <attr name="errorColor" format="color"/>
+    </declare-styleable>
+</resources>
