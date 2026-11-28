@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AppLocker</string>
+    <string name="set_pin">Configurar PIN</string>
+    <string name="set_pattern">Configurar Patrón</string>
+    <string name="manage_apps">Administrar Apps</string>
+    <string name="unlock">Desbloquear</string>
+    <string name="enter_pin">Ingresa tu PIN</string>
+    <string name="draw_pattern">Dibuja tu patrón</string>
+</resources>

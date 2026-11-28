@@ -1,0 +1,3 @@
+-keep class androidx.room.** { *; }
+-keep class com.supermovil.applocker.data.** { *; }
+-keepattributes *Annotation*
